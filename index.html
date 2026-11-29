@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="SakuKu — pencatatan keuangan pribadi yang ringan, offline, dan aman.">
+<meta name="theme-color" content="#1E3A8A">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SakuKu">
+<meta name="format-detection" content="telephone=no">
+<title>SakuKu</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<noscript><p style="padding:24px">SakuKu membutuhkan JavaScript. Aktifkan JavaScript di browser Anda.</p></noscript>
+<div id="app" aria-live="polite"></div>
+<nav class="bar" id="bar" aria-label="Navigasi utama">
+  <button data-a="nav" data-v="home"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg>Beranda</button>
+  <button data-a="nav" data-v="tx"><svg class="i" aria-hidden="true"><use href="#i-list"/></svg>Riwayat</button>
+  <button data-a="add" aria-label="Tambah transaksi"><span class="fab"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></span></button>
+  <button data-a="nav" data-v="stat"><svg class="i" aria-hidden="true"><use href="#i-pie"/></svg>Analisis</button>
+  <button data-a="nav" data-v="set"><svg class="i" aria-hidden="true"><use href="#i-sliders"/></svg>Atur</button>
+</nav>
+<div class="scrim" id="scrim"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+<div id="toast" role="status"></div>
+<div id="lock" class="on">
+  <img src="icons/icon-192.png" alt="" width="72" height="72" class="logo">
+  <b class="lt" id="lockTitle">Memuat SakuKu…</b>
+  <div class="pd" id="pd"></div>
+  <p class="lmsg" id="lockMsg"></p>
+  <div class="keys" id="lockkeys"></div>
+  <button class="forgot" id="forgot" hidden>Lupa PIN?</button>
+</div>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
+<script src="js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+ONNX Runtime Web (ort.wasm.bundle.min.mjs, ort-wasm-simd-threaded.wasm) - Copyright (c) Microsoft Corporation, MIT License.
+PaddleOCR PP-OCRv4 models (det.onnx, rec.onnx, keys.txt) - Copyright (c) PaddlePaddle Authors, Apache License 2.0.
+Models converted to ONNX (via @gutenye/ocr-models, MIT); weights stored as float16 by SakuKu.

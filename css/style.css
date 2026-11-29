@@ -190,3 +190,9 @@ select.inp{background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50
 .scanprog .meter{margin-top:14px}
 .rcview{display:block;width:100%;border-radius:14px;border:1px solid var(--line)}
 .rc{display:inline-flex;vertical-align:middle;color:var(--mute);margin-left:4px}
+/* ---------- Teks hasil scan (v1.2) ---------- */
+.ocrtext{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px;font-size:13px}
+.ocrtext summary{font-weight:600;cursor:pointer;min-height:32px;display:flex;align-items:center;color:var(--pt)}
+.ocrtext div,.ocrtext button{display:block;width:100%;text-align:left;padding:5px 6px;border-radius:8px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;white-space:pre-wrap;word-break:break-word}
+.ocrtext button{background:var(--pri2);margin:3px 0;color:var(--ink)}
+.ocrtext div{color:var(--mute)}

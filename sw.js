@@ -1,11 +1,12 @@
 /* SakuKu service worker — menyimpan file aplikasi agar bisa dibuka tanpa internet.
    Data keuangan TIDAK pernah disimpan di sini; data ada di IndexedDB perangkat. */
-const VERSION = 'sakuku-v1.1.0';
+const VERSION = 'sakuku-v1.2.0';
 const SHELL = [
   './',
   './index.html',
   './css/style.css',
   './js/scan.js',
+  './js/ocr-worker.js',
   './js/app.js',
   './manifest.webmanifest',
   './icons/icon-192.png',

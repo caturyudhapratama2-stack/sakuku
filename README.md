@@ -10,21 +10,27 @@ Android maupun iPhone**, berjalan **offline**, dan menyimpan data **hanya di HP 
 | `index.html` | Kerangka halaman, aturan keamanan (Content-Security-Policy) |
 | `css/style.css` | Tampilan: mode terang/gelap, tata letak HP |
 | `js/app.js` | Semua logika aplikasi, enkripsi, dan penyimpanan |
-| `js/scan.js` | Scan struk: olah foto, baca teks (OCR), cari total/tanggal/toko/kategori |
-| `vendor/ocr/` | Mesin OCR Tesseract.js + data bahasa Indonesia (lisensi Apache-2.0) |
+| `js/scan.js` | Scan struk: potong & luruskan foto, satukan baris, cari total/tanggal/toko/kategori |
+| `js/ocr-worker.js` | Mesin OCR utama (PaddleOCR PP-OCRv4) yang berjalan di latar belakang |
+| `vendor/paddle/` | ONNX Runtime Web (MIT) + model PaddleOCR (Apache-2.0, bobot disimpan fp16) |
+| `vendor/ocr/` | Mesin cadangan Tesseract.js + data bahasa Indonesia (Apache-2.0) |
 | `sw.js` | Service worker: menyimpan file aplikasi agar bisa dibuka tanpa internet |
 | `manifest.webmanifest` | Identitas aplikasi untuk proses "Instal / Tambah ke Layar Utama" |
 | `icons/` | Ikon aplikasi (Android, iPhone, favicon) |
 
-## Scan struk / bill (v1.1)
+## Scan struk / bill (v1.2)
 
 Ketuk **Scan struk / bill** di Beranda (atau tombol **Scan struk** saat mencatat transaksi), lalu foto struknya.
 SakuKu akan mengisi otomatis **total belanja, tanggal, nama toko, dan tebakan kategori**
 (misalnya Indomaret → Belanja, SPBU → Bensin, PLN → Tagihan, rumah makan → Makanan).
 Kalau total yang terbaca keliru, ketuk salah satu nominal lain yang ditemukan, atau ketuk angka besar untuk mengisi manual.
 
-- Teks struk dibaca **langsung di HP** (Tesseract.js). Foto **tidak dikirim ke internet**.
-- Scan pertama mengunduh pembaca struk ±5 MB sekali saja (atau lewat **Atur → Pembaca struk**). Setelah itu bisa dipakai offline.
+- Mesin utama **PaddleOCR PP-OCRv4** (lebih akurat untuk foto HP: miring, bayangan, tulisan pudar). Foto otomatis dipotong ke area kertas dan diluruskan.
+- Total dicek silang: *uang dibayar − kembalian = total*.
+- HP/browser lama yang belum mendukung WebAssembly SIMD otomatis memakai mesin cadangan Tesseract.
+- Teks struk dibaca **langsung di HP**. Foto **tidak dikirim ke internet**.
+- Ketuk **Lihat teks yang terbaca** lalu ketuk baris total jika nominal perlu dikoreksi.
+- Scan pertama mengunduh pembaca struk ±12 MB sekali saja (atau lewat **Atur → Pembaca struk**). Setelah itu bisa dipakai offline.
 - Foto struk yang sudah diperkecil disimpan bersama transaksi (ditandai ikon struk) dan **ikut terenkripsi** jika PIN aktif.
 - Tips: foto struk di tempat terang, lurus dari atas, dan memenuhi layar.
 

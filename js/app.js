@@ -7,7 +7,7 @@
 'use strict';
 
 /* ================= Ikon (SVG sprite) ================= */
-var P={home:"M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6",list:"M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01",plus:"M12 5v14M5 12h14",pie:"M12 3v9h9A9 9 0 1 1 12 3zM15 3.5A9 9 0 0 1 20.5 9H15z",sliders:"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M14 4v4M8 10v4M16 16v4",eye:"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6",eyeoff:"M3 3l18 18M10.6 6.1A10 10 0 0 1 12 6c6 0 10 6 10 6a17 17 0 0 1-3 3.5M6.6 6.6C3.9 8.4 2 12 2 12s4 7 10 7a10 10 0 0 0 4.4-1M9.9 9.9a3 3 0 0 0 4.2 4.2",search:"M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14M21 21l-5-5",x:"M6 6l12 12M18 6L6 18",bksp:"M9 5h11v14H9l-6-7zM12 9l5 6M17 9l-5 6",lock:"M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4",shield:"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4",left:"M15 6l-6 6 6 6",right:"M9 6l6 6-6 6",food:"M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 2c-2 0-3 3-3 7h3v13",car:"M5 17h14M3 17v-4l2-6h14l2 6v4zM7 17v3M17 17v3M3 12h18",fuel:"M4 22V4a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v18M3 22h12M14 9h2a2 2 0 0 1 2 2v6a2 2 0 0 0 4 0V8l-3-3M6 8h6",bill:"M5 2h14v20l-3-2-2 2-2-2-2 2-2-2-3 2zM9 7h6M9 11h6M9 15h4",salary:"M2 6h20v12H2zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6M6 12h.01M18 12h.01",bag:"M6 7h12l1 14H5zM9 7a3 3 0 0 1 6 0",heart:"M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z",book:"M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z",phone:"M7 2h10v20H7zM11 18h2",gift:"M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8c-2-4-6-4-6-1s6 1 6 1zm0 0c2-4 6-4 6-1s-6 1-6 1z",star:"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z",cash:"M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H3zM3 7V6a2 2 0 0 1 2-2h11M16 13h.01",bank:"M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 21h18",trend:"M3 17l6-6 4 4 8-8M15 7h6v6",dots:"M5 12h.01M12 12h.01M19 12h.01",swap:"M7 7h13l-4-4M17 17H4l4 4",trash:"M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3",download:"M12 3v12M7 10l5 5 5-5M5 21h14",upload:"M12 21V9M7 14l5-5 5 5M5 3h14",user:"M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21a8 8 0 0 1 16 0",moon:"M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z",save:"M5 3h11l3 3v15H5zM8 3v5h7M8 21v-7h8v7",tag:"M3 12V3h9l9 9-9 9zM7.5 7.5h.01",target:"M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8M12 12h.01",coffee:"M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 9h1a3 3 0 0 1 0 6h-1M8 2v3M12 2v3",install:"M12 3v10M8 9l4 4 4-4M5 15v4h14v-4",timer:"M12 21a8 8 0 1 0 0-16 8 8 0 0 0 0 16M12 9v4l2 2M10 2h4"};
+var P={home:"M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6",list:"M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01",plus:"M12 5v14M5 12h14",pie:"M12 3v9h9A9 9 0 1 1 12 3zM15 3.5A9 9 0 0 1 20.5 9H15z",sliders:"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M14 4v4M8 10v4M16 16v4",eye:"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6",eyeoff:"M3 3l18 18M10.6 6.1A10 10 0 0 1 12 6c6 0 10 6 10 6a17 17 0 0 1-3 3.5M6.6 6.6C3.9 8.4 2 12 2 12s4 7 10 7a10 10 0 0 0 4.4-1M9.9 9.9a3 3 0 0 0 4.2 4.2",search:"M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14M21 21l-5-5",x:"M6 6l12 12M18 6L6 18",bksp:"M9 5h11v14H9l-6-7zM12 9l5 6M17 9l-5 6",lock:"M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4",shield:"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4",left:"M15 6l-6 6 6 6",right:"M9 6l6 6-6 6",food:"M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 2c-2 0-3 3-3 7h3v13",car:"M5 17h14M3 17v-4l2-6h14l2 6v4zM7 17v3M17 17v3M3 12h18",fuel:"M4 22V4a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v18M3 22h12M14 9h2a2 2 0 0 1 2 2v6a2 2 0 0 0 4 0V8l-3-3M6 8h6",bill:"M5 2h14v20l-3-2-2 2-2-2-2 2-2-2-3 2zM9 7h6M9 11h6M9 15h4",salary:"M2 6h20v12H2zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6M6 12h.01M18 12h.01",bag:"M6 7h12l1 14H5zM9 7a3 3 0 0 1 6 0",heart:"M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z",book:"M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z",phone:"M7 2h10v20H7zM11 18h2",gift:"M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8c-2-4-6-4-6-1s6 1 6 1zm0 0c2-4 6-4 6-1s-6 1-6 1z",star:"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z",cash:"M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H3zM3 7V6a2 2 0 0 1 2-2h11M16 13h.01",bank:"M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 21h18",trend:"M3 17l6-6 4 4 8-8M15 7h6v6",dots:"M5 12h.01M12 12h.01M19 12h.01",swap:"M7 7h13l-4-4M17 17H4l4 4",trash:"M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3",download:"M12 3v12M7 10l5 5 5-5M5 21h14",upload:"M12 21V9M7 14l5-5 5 5M5 3h14",user:"M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21a8 8 0 0 1 16 0",moon:"M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z",save:"M5 3h11l3 3v15H5zM8 3v5h7M8 21v-7h8v7",tag:"M3 12V3h9l9 9-9 9zM7.5 7.5h.01",target:"M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8M12 12h.01",coffee:"M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 9h1a3 3 0 0 1 0 6h-1M8 2v3M12 2v3",install:"M12 3v10M8 9l4 4 4-4M5 15v4h14v-4",timer:"M12 21a8 8 0 1 0 0-16 8 8 0 0 0 0 16M12 9v4l2 2M10 2h4",camera:"M3 8h4l2-3h6l2 3h4v12H3zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8",image:"M3 4h18v16H3zM8.5 10a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M21 15l-5-5L5 20",receipt:"M5 2h14v20l-3-2-2 2-2-2-2 2-2-2-3 2zM9 7h6M9 11h6M9 15h3",scan:"M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M7 12h10"};
 document.getElementById('defs').innerHTML=Object.keys(P).map(function(k){return '<symbol id="i-'+k+'" viewBox="0 0 24 24"><path d="'+P[k]+'"/></symbol>'}).join('');
 function ic(n,s){return '<svg class="i" aria-hidden="true"'+(s?' style="width:'+s+'px;height:'+s+'px"':'')+'><use href="#i-'+n+'"/></svg>'}
 
@@ -50,7 +50,7 @@ function sanitize(o){
  var out={wallets:o.wallets.map(function(w){return {id:num(w.id),name:str(w.name,30),initial_balance:num(w.initial_balance),icon:safeIcon(w.icon),color:safeColor(w.color)}}),
   categories:o.categories.map(function(c){return {id:num(c.id),name:str(c.name,24),type:type(c.type,['EXPENSE','INCOME']),icon:safeIcon(c.icon),color:safeColor(c.color)}}),
   budgets:(Array.isArray(o.budgets)?o.budgets:[]).map(function(b){return {id:num(b.id),category_id:num(b.category_id),limit_amount:num(b.limit_amount),month_year:/^\d{4}-\d{2}$/.test(b.month_year)?b.month_year:ym(new Date())}}),
-  tx:o.tx.map(function(t){return {id:num(t.id),wallet_id:num(t.wallet_id),to_wallet_id:t.to_wallet_id==null?null:num(t.to_wallet_id),category_id:t.category_id==null?null:num(t.category_id),amount:Math.abs(num(t.amount)),type:type(t.type,['EXPENSE','INCOME','TRANSFER']),note:str(t.note,80),date:Math.floor(num(t.date))}}),
+  tx:o.tx.map(function(t){return {id:num(t.id),wallet_id:num(t.wallet_id),to_wallet_id:t.to_wallet_id==null?null:num(t.to_wallet_id),category_id:t.category_id==null?null:num(t.category_id),amount:Math.abs(num(t.amount)),type:type(t.type,['EXPENSE','INCOME','TRANSFER']),note:str(t.note,80),date:Math.floor(num(t.date)),rcpt:!!t.rcpt}}),
   settings:d.settings,seq:1};
  var s=o.settings||{};out.settings.name=str(s.name,24);out.settings.theme=type(s.theme,['system','light','dark']);out.settings.hide=!!s.hide;
  out.settings.autolock=[0,60,300,-1].indexOf(+s.autolock)>=0?+s.autolock:60;out.settings.installHidden=!!s.installHidden;out.settings.lastWallet=s.lastWallet==null?null:num(s.lastWallet);
@@ -65,6 +65,8 @@ function idb(){if(idbP)return idbP;idbP=new Promise(function(res){try{var r=inde
 function kvGet(k){return idb().then(function(db){if(!db)return lsGet(k);return new Promise(function(res){try{var q=db.transaction('kv','readonly').objectStore('kv').get(k);q.onsuccess=function(){res(q.result===undefined?lsGet(k):q.result)};q.onerror=function(){res(lsGet(k))}}catch(e){res(lsGet(k))}})})}
 function kvSet(k,v){return idb().then(function(db){if(!db)return lsSet(k,v);return new Promise(function(res,rej){try{var tx=db.transaction('kv','readwrite');tx.objectStore('kv').put(v,k);tx.oncomplete=function(){try{localStorage.removeItem('sakuku:'+k)}catch(e){}res()};tx.onerror=function(){lsSet(k,v);res()}}catch(e){lsSet(k,v);res()}})})}
 function kvDel(k){try{localStorage.removeItem('sakuku:'+k)}catch(e){}return idb().then(function(db){if(!db)return;return new Promise(function(res){try{var tx=db.transaction('kv','readwrite');tx.objectStore('kv').delete(k);tx.oncomplete=res;tx.onerror=res}catch(e){res()}})})}
+function kvKeys(prefix){return idb().then(function(db){var ls=[];try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k.indexOf('sakuku:'+prefix)===0)ls.push(k.slice(7))}}catch(e){}
+ if(!db)return ls;return new Promise(function(res){try{var q=db.transaction('kv','readonly').objectStore('kv').getAllKeys();q.onsuccess=function(){res(ls.concat(q.result.filter(function(k){return String(k).indexOf(prefix)===0})))};q.onerror=function(){res(ls)}}catch(e){res(ls)}})})}
 function lsGet(k){try{var v=localStorage.getItem('sakuku:'+k);return v?JSON.parse(v):null}catch(e){return null}}
 function lsSet(k,v){try{localStorage.setItem('sakuku:'+k,JSON.stringify(v))}catch(e){toast('Penyimpanan perangkat penuh!')}}
 
@@ -110,7 +112,7 @@ function sgn(n){return n<0?'−':''}
 function txRow(t){var c=C(t.category_id),w=W(t.wallet_id),to=W(t.to_wallet_id),tr=t.type==='TRANSFER';
  var title=tr?'Transfer':(c?c.name:'Tanpa kategori');var sub=[t.note,tr?((w?w.name:'?')+' → '+(to?to.name:'?')):(w?w.name:'')].filter(Boolean).join(' · ');
  var col=tr?'#64748B':(c?c.color:'#64748B'),icn=tr?'swap':(c?c.icon:'dots'),sign=t.type==='INCOME'?'+':t.type==='EXPENSE'?'−':'';
- return '<button class="row" data-a="edit" data-id="'+t.id+'"><span class="badge" style="background:'+safeColor(col)+'">'+ic(safeIcon(icn))+'</span><span class="t"><b>'+esc(title)+'</b><small>'+esc(sub)+'</small></span><span class="amt '+(tr?'trf':t.type==='INCOME'?'inc':'exp')+'">'+sign+fmt(t.amount)+'</span></button>'}
+ return '<button class="row" data-a="edit" data-id="'+t.id+'"><span class="badge" style="background:'+safeColor(col)+'">'+ic(safeIcon(icn))+'</span><span class="t"><b>'+esc(title)+(t.rcpt?' <span class="rc" title="Ada foto struk">'+ic('receipt',14)+'</span>':'')+'</b><small>'+esc(sub)+'</small></span><span class="amt '+(tr?'trf':t.type==='INCOME'?'inc':'exp')+'">'+sign+fmt(t.amount)+'</span></button>'}
 function budgetRows(k){var ex=inMonth(k).filter(function(t){return t.type==='EXPENSE'});
  return S.budgets.filter(function(b){return b.month_year===k}).map(function(b){var c=C(b.category_id);
   var sp=ex.filter(function(t){return t.category_id===b.category_id}).reduce(function(a,t){return a+t.amount},0);var p=b.limit_amount?sp/b.limit_amount:0;
@@ -124,7 +126,7 @@ function vHome(){var now=new Date(),k=ym(now),m=sums(inMonth(k)),rec=sorted(S.tx
  '<div class="lbl">Total Saldo</div><div class="big num">'+(total()<0&&!V.hide?'−':'')+money(total())+'</div>'+
  '<div class="io"><div><small><span class="dot" style="background:var(--inc)"></span>Pemasukan '+BLN[now.getMonth()]+'</small><b class="num">'+money(m.i)+'</b></div><div><small><span class="dot" style="background:var(--exp)"></span>Pengeluaran '+BLN[now.getMonth()]+'</small><b class="num">'+money(m.e)+'</b></div></div></div>'+
  (showInstall?'<div class="secure">'+ic('install')+'<span style="flex:1"><b>Pasang SakuKu di layar utama</b><br>Buka seperti aplikasi biasa, tetap jalan tanpa internet.<br><button class="btn" style="min-height:40px;margin-top:8px" data-a="install">Pasang</button> <button style="min-height:40px;margin-left:10px;color:var(--mute)" data-a="hideinstall">Nanti</button></span></div>':'')+
- (warn?'<button class="alert" data-a="nav" data-v="stat">'+ic('target')+'<span>'+warn+' anggaran bulan ini mendekati atau melewati batas.</span></button>':'')+
+ '<button class="quick" data-a="quickscan">'+ic('camera')+'<span><b>Scan struk / bill</b><small>Foto struk, nominal & kategori terisi otomatis</small></span>'+ic('right',18)+'</button>'+(warn?'<button class="alert" data-a="nav" data-v="stat">'+ic('target')+'<span>'+warn+' anggaran bulan ini mendekati atau melewati batas.</span></button>':'')+
  '<h2>Dompet Saya<button data-a="wallet">+ Dompet</button></h2><div class="chips">'+S.wallets.map(function(w){return '<button class="wchip" data-a="wallet" data-id="'+w.id+'"><span class="badge" style="background:'+safeColor(w.color)+'">'+ic(safeIcon(w.icon))+'</span><span><small>'+esc(w.name)+'</small><b class="num">'+(V.hide?'••••':sgn(bal(w))+sfmt(bal(w)))+'</b></span></button>'}).join('')+'</div>'+
  '<h2>Transaksi Terakhir'+(S.tx.length?'<button data-a="nav" data-v="tx">Lihat semua</button>':'')+'</h2>'+
  (rec.length?'<div class="list">'+rec.map(txRow).join('')+'</div>':'<div class="list empty">'+ic('cash')+'<p>Belum ada transaksi. Ketuk tombol <b>+</b> untuk mencatat yang pertama.</p><button class="btn ghost" data-a="sample">Coba dengan data contoh</button></div>')}
@@ -173,10 +175,11 @@ function vSet(){var pin=!!KEY,th={system:'Ikuti sistem',light:'Terang',dark:'Gel
  return '<h1>Pengaturan</h1><div class="list">'+r('name','user','Nama',esc(S.settings.name||'Belum diisi'))+r('install','install','Pasang di layar utama',inst)+'</div>'+
  '<h2>Dompet<button data-a="wallet">+ Tambah</button></h2><div class="list">'+S.wallets.map(function(w){return '<button class="row" data-a="wallet" data-id="'+w.id+'"><span class="badge" style="background:'+safeColor(w.color)+'">'+ic(safeIcon(w.icon))+'</span><span class="t"><b>'+esc(w.name)+'</b><small>Saldo awal '+fmt(w.initial_balance)+'</small></span><span class="amt num">'+sgn(bal(w))+fmt(bal(w))+'</span></button>'}).join('')+'</div>'+
  '<h2>Kategori<button data-a="cat">+ Tambah</button></h2>'+['EXPENSE','INCOME'].map(function(ty){return '<p class="mute" style="margin:10px 4px 6px;font-weight:600">'+(ty==='EXPENSE'?'Pengeluaran':'Pemasukan')+'</p><div class="card" style="padding:8px"><div class="cats">'+S.categories.filter(function(c){return c.type===ty}).map(function(c){return '<button class="cat" data-a="cat" data-id="'+c.id+'"><span class="badge" style="background:'+safeColor(c.color)+'">'+ic(safeIcon(c.icon))+'</span>'+esc(c.name)+'</button>'}).join('')+'</div></div>'}).join('')+
+ '<h2>Scan struk</h2><div class="list">'+r('ocrprep','scan','Pembaca struk',(window.SakuScan&&SakuScan.ready())?'Siap dipakai offline':'Unduh sekali (±5 MB) agar bisa scan tanpa internet')+'</div>'+
  '<h2>Keamanan & tampilan</h2><div class="list">'+r('pin','lock','Kunci PIN',pin?'Aktif · data terenkripsi':'Nonaktif · data belum terenkripsi')+(pin?r('autolock','timer','Kunci otomatis',AUTOLOCK[S.settings.autolock]):'')+(pin?r('locknow','shield','Kunci sekarang','Tutup akses sampai PIN dimasukkan'):'')+r('theme','moon','Tema',th)+'</div>'+
  '<div class="secure">'+ic('shield')+'<span>'+(pin?'Data Anda <b>terenkripsi AES-256</b> dengan PIN dan hanya tersimpan di perangkat ini. Tidak ada data yang dikirim ke internet.':'Data hanya tersimpan di perangkat ini dan tidak dikirim ke internet. <b>Aktifkan PIN</b> agar data juga terenkripsi.')+'</span></div>'+
- '<h2>Data & cadangan</h2><div class="list">'+r('csv','download','Ekspor CSV / Excel','Semua transaksi, bisa dibuka di Excel')+r('backup','save','Cadangkan data',pin?'File .json terenkripsi dengan PIN':'File .json — simpan ke HP / Google Drive')+r('restore','upload','Pulihkan dari cadangan','Ganti data dengan file cadangan')+r('reset','trash','Hapus semua data','Mulai dari awal')+'</div>'+
- '<p class="note">SakuKu 1.0 · '+S.tx.length+' transaksi tercatat'+(storageOk?' · penyimpanan permanen aktif':'')+'</p>'}
+ '<h2>Data & cadangan</h2><div class="list">'+r('csv','download','Ekspor CSV / Excel','Semua transaksi, bisa dibuka di Excel')+r('backup','save','Cadangkan data',(pin?'File .json terenkripsi dengan PIN':'File .json — simpan ke HP / Google Drive')+' · foto struk tidak ikut')+r('restore','upload','Pulihkan dari cadangan','Ganti data dengan file cadangan')+r('reset','trash','Hapus semua data','Mulai dari awal')+'</div>'+
+ '<p class="note">SakuKu 1.1 · '+S.tx.length+' transaksi tercatat'+(storageOk?' · penyimpanan permanen aktif':'')+'</p>'}
 
 function render(){if(!S)return;$('app').innerHTML=({home:vHome,tx:vTx,stat:vStat,set:vSet}[V.view]||vHome)();
  Array.prototype.forEach.call(document.querySelectorAll('nav.bar [data-v]'),function(b){b.classList.toggle('on',b.getAttribute('data-v')===V.view)})}
@@ -210,11 +213,16 @@ function drawTx(){var f=F,val=calc(f.expr),isOp=/[-+*/]/.test(f.expr.replace(/^-
  var disp='<button class="display" data-a="step1" aria-label="Ubah nominal"><div class="ex num">'+(f.expr&&isOp?esc(prettyExpr(f.expr)):'&nbsp;')+'</div><div class="rs num '+(f.type==='INCOME'?'inc':f.type==='EXPENSE'?'exp':'')+'">'+(isNaN(val)?'—':fmt(val))+'</div></button>';
  var body;
  if(f.step===1){var K=['7','8','9','÷','4','5','6','×','1','2','3','−','000','0','⌫','+'];
-  body=disp+'<div class="keys">'+K.map(function(k){return '<button data-a="key" data-k="'+k+'" class="'+('÷×−+'.indexOf(k)>=0?'op':'')+'" aria-label="'+(k==='⌫'?'Hapus':k)+'">'+(k==='⌫'?ic('bksp'):k)+'</button>'}).join('')+'</div>'+
+  body=(f.id?'':'<div class="scanbar"><button class="btn ghost" data-a="scan" data-src="cam">'+ic('camera')+'Scan struk</button><button class="btn ghost" data-a="scan" data-src="gal" aria-label="Pilih foto struk dari galeri">'+ic('image')+'Galeri</button></div>')+disp+'<div class="keys">'+K.map(function(k){return '<button data-a="key" data-k="'+k+'" class="'+('÷×−+'.indexOf(k)>=0?'op':'')+'" aria-label="'+(k==='⌫'?'Hapus':k)+'">'+(k==='⌫'?ic('bksp'):k)+'</button>'}).join('')+'</div>'+
   '<div class="grid2" style="margin-top:10px"><button class="btn ghost" data-a="key" data-k="C">Bersihkan</button><button class="btn" data-a="next"'+(val>0?'':' disabled')+'>Lanjut</button></div>'}
  else{var tr=f.type==='TRANSFER',cats=S.categories.filter(function(c){return c.type===f.type});
   var wp=function(sel,a){return '<div class="wpick">'+S.wallets.map(function(w){return '<button class="'+(sel===w.id?'on':'')+'" data-a="'+a+'" data-id="'+w.id+'"><span class="dot" style="background:'+safeColor(w.color)+'"></span>'+esc(w.name)+'</button>'}).join('')+'</div>'};
-  body=disp+(tr?'<label class="field"><span>Dari dompet</span></label>'+wp(f.w,'pw')+'<label class="field"><span>Ke dompet</span></label>'+wp(f.to,'pto')
+  var scanPanel='';
+  if(f.scan){var sc=f.scan;scanPanel='<div class="scanres"><img src="'+sc.thumb+'" alt="Foto struk" data-a="viewrcpt"><div><b>'+(sc.total?'Struk terbaca':'Total tidak ditemukan')+'</b><small>'+esc(sc.merchant||'Toko tidak terbaca')+(sc.date?' · '+ymd(sc.date):'')+'</small>'+
+   (sc.candidates.length?'<small style="margin-top:6px">Bukan totalnya? Pilih nominal lain:</small><div class="amts">'+sc.candidates.map(function(v){return '<button data-a="pickamt" data-v="'+v+'" class="num">'+sfmt(v)+'</button>'}).join('')+'</div>':'')+
+   '<small style="margin-top:4px">Ketuk nominal di atas untuk mengubah manual.</small></div></div>'}
+  else if(f.orig&&f.orig.rcpt)scanPanel='<button class="btn ghost wide" style="margin-bottom:6px" data-a="viewrcpt">'+ic('receipt')+'Lihat foto struk</button>';
+  body=disp+scanPanel+(tr?'<label class="field"><span>Dari dompet</span></label>'+wp(f.w,'pw')+'<label class="field"><span>Ke dompet</span></label>'+wp(f.to,'pto')
   :'<label class="field"><span>Kategori</span></label><div class="cats">'+cats.map(function(c){return '<button class="cat '+(f.cat===c.id?'on':'')+'" data-a="pcat" data-id="'+c.id+'"><span class="badge" style="background:'+safeColor(c.color)+'">'+ic(safeIcon(c.icon))+'</span>'+esc(c.name)+'</button>'}).join('')+'</div><label class="field"><span>Dompet</span></label>'+wp(f.w,'pw'))+
   '<div class="grid2"><label class="field"><span>Tanggal</span><input class="inp" type="date" id="fdate" value="'+esc(f.date)+'"></label><label class="field"><span>Catatan (opsional)</span><input class="inp" id="fnote" maxlength="80" placeholder="mis. Makan siang" value="'+esc(f.note)+'"></label></div>'+
   '<button class="btn wide" style="margin-top:16px" data-a="savetx">'+(f.id?'Simpan perubahan':'Simpan')+'</button>'+(f.id?'<button class="btn red wide" style="margin-top:8px" data-a="deltx">'+ic('trash',18)+'Hapus transaksi</button>':'')}
@@ -226,10 +234,10 @@ function saveTx(){var f=F,amt=Math.round(calc(f.expr)*100)/100;if(!(amt>0)||amt>
  if(f.type==='TRANSFER'){if(!f.to||f.to===f.w)return toast('Pilih dompet tujuan yang berbeda')}else if(!f.cat)return toast('Pilih kategori dulu');
  if(!/^\d{4}-\d{2}-\d{2}$/.test(f.date))return toast('Tanggal tidak valid');
  var d=f.date===ymd(new Date())?new Date():parseYmd(f.date);
- var rec={id:f.id||nid(),wallet_id:f.w,to_wallet_id:f.type==='TRANSFER'?f.to:null,category_id:f.type==='TRANSFER'?null:f.cat,amount:amt,type:f.type,note:f.note.trim().slice(0,80),date:Math.floor(d.getTime()/1000)};
+ var rec={id:f.id||nid(),wallet_id:f.w,to_wallet_id:f.type==='TRANSFER'?f.to:null,category_id:f.type==='TRANSFER'?null:f.cat,amount:amt,type:f.type,note:f.note.trim().slice(0,80),date:Math.floor(d.getTime()/1000),rcpt:!!(f.scan&&f.scan.thumb)||!!(f.orig&&f.orig.rcpt)};
  if(f.orig&&ymd(txD(f.orig))===f.date)rec.date=f.orig.date;
  if(f.id){for(var i=0;i<S.tx.length;i++)if(S.tx[i].id===f.id){S.tx[i]=rec;break}}else S.tx.push(rec);
- S.settings.lastWallet=f.w;var was=!!f.id;touch();closeSheet();render();toast(was?'Transaksi diperbarui':'Transaksi tersimpan')}
+ S.settings.lastWallet=f.w;var was=!!f.id,img=f.scan&&f.scan.thumb;touch();if(img)saveReceipt(rec.id,img);closeSheet();render();toast(was?'Transaksi diperbarui':(img?'Transaksi dari struk tersimpan':'Transaksi tersimpan'))}
 
 /* ================= Form dompet / kategori / anggaran ================= */
 function swatches(cur){return '<div class="sw">'+COLORS.map(function(c){return '<button class="'+(c===cur?'on':'')+'" style="background:'+c+'" data-a="pcol" data-c="'+c+'" aria-label="Warna '+c+'"></button>'}).join('')+'</div>'}
@@ -269,6 +277,30 @@ function budgetForm(id){var b=find(S.budgets,function(x){return x.id===id}),ex=S
 function copyBud(){var prev=S.budgets.map(function(b){return b.month_year}).filter(function(m){return m<V.am}).sort().pop();if(!prev)return toast('Tidak ada anggaran bulan sebelumnya');
  S.budgets.filter(function(b){return b.month_year===prev}).forEach(function(b){S.budgets.push({id:nid(),category_id:b.category_id,limit_amount:b.limit_amount,month_year:V.am})});touch();render();toast('Disalin dari '+ymLabel(prev))}
 
+/* ================= Foto struk (disimpan terpisah, terenkripsi bila PIN aktif) ================= */
+function saveReceipt(id,img){var p=KEY?encrypt({img:img},KEY,SALT,PINLEN):Promise.resolve({enc:false,img:img});return p.then(function(r){return kvSet('rcpt:'+id,r)}).catch(function(){})}
+function loadReceipt(id,key){return kvGet('rcpt:'+id).then(function(r){if(!r)return null;if(!r.enc)return r.img;var k=key||KEY;if(!k)return null;return decrypt(r,k).then(function(o){return o.img})})}
+function reencryptReceipts(oldKey){return kvKeys('rcpt:').then(function(keys){return keys.reduce(function(chain,k){return chain.then(function(){return kvGet(k).then(function(r){if(!r)return;
+ var get=r.enc?(oldKey?decrypt(r,oldKey).then(function(o){return o.img}):Promise.resolve(null)):Promise.resolve(r.img);
+ return get.then(function(img){if(img)return saveReceipt(k.slice(5),img)})}).catch(function(){})})},Promise.resolve())})}
+function wipeReceipts(){return kvKeys('rcpt:').then(function(keys){return Promise.all(keys.map(kvDel))})}
+function viewReceipt(){var f=F;if(!f)return;var show=function(img){if(!F)return;openSheet('Foto struk',img?'<img class="rcview" src="'+img+'" alt="Foto struk">':'<p class="mute">Foto struk tidak ditemukan.</p>','');
+  var b=document.createElement('button');b.className='btn ghost wide';b.style.marginTop='10px';b.textContent='Kembali';b.onclick=drawTx;sheet.appendChild(b)};
+ if(f.scan&&f.scan.thumb)return show(f.scan.thumb);loadReceipt(f.orig.id).then(function(img){show(img&&/^data:image\/jpeg;base64,/.test(img)?img:null)}).catch(function(){show(null)})}
+function onScanFile(file){if(!file||!F)return;if(!window.SakuScan)return toast('Fitur scan belum termuat');if(!/^image\//.test(file.type||'image/'))return toast('Pilih file foto');
+ openSheet('Scan struk','<div class="scanprog">'+ic('scan',40)+'<p id="spMsg">Memproses foto…</p><div class="meter"><i id="spBar" style="width:5%;background:var(--pri)"></i></div><p class="note">Struk dibaca langsung di HP Anda — foto tidak dikirim ke internet.</p></div>');
+ var cur=F;
+ SakuScan.read(file,function(msg,p){var m=$('spMsg'),b=$('spBar');if(m)m.textContent=msg;if(b)b.style.width=Math.max(5,Math.round((p||0)*100))+'%'}).then(function(r){
+  if(F!==cur)return;
+  F.scan=r;F.type='EXPENSE';F.to=null;if(r.total)F.expr=String(r.total);
+  var c=r.category?find(S.categories,function(x){return x.type==='EXPENSE'&&x.name.toLowerCase()===r.category.toLowerCase()}):null;F.cat=c?c.id:null;
+  if(r.date)F.date=ymd(r.date);if(r.merchant&&!F.note)F.note=r.merchant;F.step=2;drawTx();
+  toast(r.total?'Periksa hasilnya, lalu Simpan':'Total tidak terbaca — ketuk nominal untuk mengisi')
+ }).catch(function(){if(F!==cur)return;drawTx();toast('Gagal membaca struk. Coba foto lebih terang dan lurus.')})}
+['camIn','galIn'].forEach(function(id){var el=$(id);if(el)el.onchange=function(){var f=el.files[0];el.value='';onScanFile(f)}});
+function prepOcr(){if(!window.SakuScan)return;openSheet('Pembaca struk','<div class="scanprog">'+ic('scan',40)+'<p id="spMsg">Mengunduh pembaca struk…</p><div class="meter"><i id="spBar" style="width:5%;background:var(--pri)"></i></div><p class="note">Sekali saja (±5 MB). Setelah itu scan struk bisa dipakai tanpa internet.</p></div>');
+ SakuScan.prefetch(function(m){var b=$('spBar');if(b&&m.progress)b.style.width=Math.max(5,Math.round(m.progress*100))+'%'}).then(function(){closeSheet();render();toast('Pembaca struk siap dipakai offline')}).catch(function(){closeSheet();toast('Gagal mengunduh. Periksa koneksi internet.')})}
+
 /* ================= Layar PIN (buka kunci / verifikasi) ================= */
 var lockEl=$('lock'),PADS=null,pinBuf='',busy=false;
 function guard(){try{return JSON.parse(localStorage.getItem('sakuku:guard'))||{n:0,until:0}}catch(e){return {n:0,until:0}}}
@@ -292,7 +324,7 @@ function lockKey(k){if(!PADS||busy)return;if(k==='batal'){lockEl.classList.remov
   var pd=$('pd');pd.classList.remove('shake');void pd.offsetWidth;pd.classList.add('shake');pinBuf='';drawPd();
   $('lockMsg').textContent='PIN salah'+(g.n<5?' ('+(5-g.n)+' kesempatan sebelum dijeda)':'');tickGuard()})}
 $('forgot').onclick=function(){openSheet('Lupa PIN','<p>Karena data dienkripsi dengan PIN, data <b>tidak bisa dibuka tanpa PIN</b>. Satu-satunya cara adalah menghapus semua data di perangkat ini dan mulai dari awal (atau pulihkan dari file cadangan yang Anda ingat PIN-nya).</p><button class="btn red wide" style="margin-top:12px" id="wipe">Hapus semua data & mulai baru</button><button class="btn ghost wide" style="margin-top:8px" data-a="close">Batal</button>',function(s){
- s.querySelector('#wipe').onclick=function(){closeSheet();kvDel('state').then(function(){setGuard({n:0,until:0});KEY=null;SALT=null;S=defaults();persist();lockEl.classList.remove('on');PADS=null;applyTheme();render();toast('Data dihapus. Selamat mulai baru!')})}})};
+ s.querySelector('#wipe').onclick=function(){closeSheet();kvDel('state').then(wipeReceipts).then(function(){setGuard({n:0,until:0});KEY=null;SALT=null;S=defaults();persist();lockEl.classList.remove('on');PADS=null;applyTheme();render();toast('Data dihapus. Selamat mulai baru!')})}})};
 
 function unlockWith(rec){return function(pin){return deriveKey(pin,unb64(rec.salt),rec.iter).then(function(k){return decrypt(rec,k).then(function(data){
  S=sanitize(data);KEY=k;SALT=unb64(rec.salt);PINLEN=rec.pinLen||pin.length;LASTREC=rec;return true})}).catch(function(){return false})}}
@@ -306,7 +338,7 @@ function pinSheet(){if(!hasCrypto)return toast('Browser ini tidak mendukung enkr
  var on=!!KEY;
  if(on)return verifyCurrent(function(){openSheet('Kunci PIN','<button class="btn ghost wide" id="chg">Ganti PIN</button><button class="btn red wide" style="margin-top:8px" id="off">Matikan PIN</button><p class="note">Mematikan PIN akan menyimpan data tanpa enkripsi.</p>',function(s){
   s.querySelector('#chg').onclick=function(){newPinSheet()};
-  s.querySelector('#off').onclick=function(){KEY=null;SALT=null;PINLEN=0;persist();closeSheet();render();toast('PIN dimatikan')}})});
+  s.querySelector('#off').onclick=function(){var old=KEY;KEY=null;SALT=null;PINLEN=0;persist().then(function(){return reencryptReceipts(old)});closeSheet();render();toast('PIN dimatikan')}})});
  newPinSheet()}
 function newPinSheet(){openSheet('Atur PIN','<p class="mute">PIN 4–6 angka. Data akan dienkripsi dengan PIN ini. <b>Jangan lupa PIN Anda</b> — data tidak bisa dibuka tanpanya.</p>'+
  '<label class="field"><span>PIN baru</span><input class="inp num" id="p1" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="new-password"></label>'+
@@ -315,7 +347,7 @@ function newPinSheet(){openSheet('Atur PIN','<p class="mute">PIN 4–6 angka. Da
  var p1=s.querySelector('#p1'),p2=s.querySelector('#p2');[p1,p2].forEach(function(p){p.oninput=function(){p.value=p.value.replace(/\D/g,'')}});p1.focus();
  s.querySelector('#ps').onclick=function(){var v=p1.value;if(!/^\d{4,6}$/.test(v))return toast('PIN harus 4–6 angka');if(/^(\d)\1+$/.test(v)||'0123456789'.indexOf(v)>=0||'9876543210'.indexOf(v)>=0)return toast('PIN terlalu mudah ditebak');if(v!==p2.value)return toast('PIN tidak sama');
   var btn=this;btn.disabled=true;btn.textContent='Mengenkripsi…';var salt=rand(16);
-  deriveKey(v,salt).then(function(k){KEY=k;SALT=salt;PINLEN=v.length;return persist()}).then(function(){closeSheet();render();toast('PIN aktif — data terenkripsi')}).catch(function(){btn.disabled=false;btn.textContent='Simpan PIN';toast('Gagal mengaktifkan PIN')})}})}
+  var old=KEY;deriveKey(v,salt).then(function(k){KEY=k;SALT=salt;PINLEN=v.length;return persist()}).then(function(){return reencryptReceipts(old)}).then(function(){closeSheet();render();toast('PIN aktif — data terenkripsi')}).catch(function(){btn.disabled=false;btn.textContent='Simpan PIN';toast('Gagal mengaktifkan PIN')})}})}
 
 /* Kunci otomatis saat aplikasi ditinggalkan */
 var hiddenAt=0;
@@ -344,7 +376,7 @@ var fileIn=$('file');
 fileIn.onchange=function(){var f=fileIn.files[0];fileIn.value='';if(!f)return;if(f.size>20*1024*1024)return toast('File terlalu besar');var r=new FileReader();
  r.onload=function(){var o;try{o=JSON.parse(r.result)}catch(e){return toast('File cadangan tidak valid')}
   var apply=function(data){var clean;try{clean=sanitize(data)}catch(e){return toast('Isi file cadangan tidak dikenali')}
-   ask('Ganti semua data dengan cadangan ini ('+clean.tx.length+' transaksi)? Data saat ini akan tertimpa.',function(){var th=S.settings;S=clean;S.settings.autolock=th.autolock;persist();V.hide=!!S.settings.hide;applyTheme();render();toast('Data dipulihkan')},'Pulihkan')};
+   ask('Ganti semua data dengan cadangan ini ('+clean.tx.length+' transaksi)? Data saat ini akan tertimpa.',function(){var th=S.settings;clean.tx.forEach(function(t){t.rcpt=false});wipeReceipts();S=clean;S.settings.autolock=th.autolock;persist();V.hide=!!S.settings.hide;applyTheme();render();toast('Data dipulihkan')},'Pulihkan')};
   if(o&&o.enc){if(!hasCrypto)return toast('Browser ini tidak mendukung enkripsi');var got=null;
    pinPad({title:'PIN file cadangan',len:o.pinLen,cancel:true,verify:function(pin){return deriveKey(pin,unb64(o.salt),o.iter).then(function(k){return decrypt(o,k)}).then(function(d){got=d;return true}).catch(function(){return false})},onOk:function(){apply(got)}})}
   else if(o&&o.app==='sakuku'&&o.data)apply(o.data);else apply(o)};
@@ -392,7 +424,12 @@ document.addEventListener('click',function(e){var b=e.target.closest?e.target.cl
  case 'pw':F.w=id;if(F.to===id){var o2=find(S.wallets,function(w){return w.id!==id});F.to=o2?o2.id:null}drawTx();break;
  case 'pto':F.to=id;drawTx();break;
  case 'savetx':saveTx();break;
- case 'deltx':var orig=F.orig;ask('Hapus transaksi ini?',function(){S.tx=S.tx.filter(function(x){return x.id!==orig.id});touch();render();toast('Transaksi dihapus')});break;
+ case 'quickscan':txSheet();if(F)$('camIn').click();break;
+ case 'scan':(b.getAttribute('data-src')==='cam'?$('camIn'):$('galIn')).click();break;
+ case 'pickamt':F.expr=b.getAttribute('data-v');drawTx();break;
+ case 'viewrcpt':viewReceipt();break;
+ case 'ocrprep':prepOcr();break;
+ case 'deltx':var orig=F.orig;ask('Hapus transaksi ini?',function(){S.tx=S.tx.filter(function(x){return x.id!==orig.id});if(orig.rcpt)kvDel('rcpt:'+orig.id);touch();render();toast('Transaksi dihapus')});break;
  case 'clearf':V.q=V.ft=V.fw=V.fc=V.from=V.to='';render();break;
  case 'mon':var p=V.am.split('-');V.am=ym(new Date(+p[0],+p[1]-1+(+b.getAttribute('data-d')),1));render();break;
  case 'period':V.period=b.getAttribute('data-v');render();break;
@@ -413,7 +450,7 @@ document.addEventListener('click',function(e){var b=e.target.closest?e.target.cl
  case 'backup':backup();break;
  case 'restore':fileIn.click();break;
  case 'sample':sample();break;
- case 'reset':ask('Hapus <b>semua</b> transaksi, dompet, kategori, dan anggaran? Tindakan ini tidak bisa dibatalkan.',function(){var keep=S.settings;S=defaults();S.settings.theme=keep.theme;S.settings.autolock=keep.autolock;S.settings.installHidden=keep.installHidden;touch();render();toast('Semua data dihapus')});break;
+ case 'reset':ask('Hapus <b>semua</b> transaksi, dompet, kategori, dan anggaran? Tindakan ini tidak bisa dibatalkan.',function(){var keep=S.settings;wipeReceipts();S=defaults();S.settings.theme=keep.theme;S.settings.autolock=keep.autolock;S.settings.installHidden=keep.installHidden;touch();render();toast('Semua data dihapus')});break;
  }});
 document.addEventListener('input',function(e){var t=e.target;if(S&&V.view==='tx'&&['q','ft','fw','fc','from','to'].indexOf(t.id)>=0){V[t.id]=t.value;var pos=t.selectionStart;render();if(t.id==='q'){var n=$('q');n.focus();try{n.setSelectionRange(pos,pos)}catch(_){}}}});
 document.addEventListener('keydown',function(e){if(lockEl.classList.contains('on')&&PADS){if(/^\d$/.test(e.key))lockKey(e.key);else if(e.key==='Backspace')lockKey('⌫');else if(e.key==='Escape'&&PADS.cancel)lockKey('batal');return}

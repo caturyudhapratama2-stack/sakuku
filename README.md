@@ -10,9 +10,23 @@ Android maupun iPhone**, berjalan **offline**, dan menyimpan data **hanya di HP 
 | `index.html` | Kerangka halaman, aturan keamanan (Content-Security-Policy) |
 | `css/style.css` | Tampilan: mode terang/gelap, tata letak HP |
 | `js/app.js` | Semua logika aplikasi, enkripsi, dan penyimpanan |
+| `js/scan.js` | Scan struk: olah foto, baca teks (OCR), cari total/tanggal/toko/kategori |
+| `vendor/ocr/` | Mesin OCR Tesseract.js + data bahasa Indonesia (lisensi Apache-2.0) |
 | `sw.js` | Service worker: menyimpan file aplikasi agar bisa dibuka tanpa internet |
 | `manifest.webmanifest` | Identitas aplikasi untuk proses "Instal / Tambah ke Layar Utama" |
 | `icons/` | Ikon aplikasi (Android, iPhone, favicon) |
+
+## Scan struk / bill (v1.1)
+
+Ketuk **Scan struk / bill** di Beranda (atau tombol **Scan struk** saat mencatat transaksi), lalu foto struknya.
+SakuKu akan mengisi otomatis **total belanja, tanggal, nama toko, dan tebakan kategori**
+(misalnya Indomaret → Belanja, SPBU → Bensin, PLN → Tagihan, rumah makan → Makanan).
+Kalau total yang terbaca keliru, ketuk salah satu nominal lain yang ditemukan, atau ketuk angka besar untuk mengisi manual.
+
+- Teks struk dibaca **langsung di HP** (Tesseract.js). Foto **tidak dikirim ke internet**.
+- Scan pertama mengunduh pembaca struk ±5 MB sekali saja (atau lewat **Atur → Pembaca struk**). Setelah itu bisa dipakai offline.
+- Foto struk yang sudah diperkecil disimpan bersama transaksi (ditandai ikon struk) dan **ikut terenkripsi** jika PIN aktif.
+- Tips: foto struk di tempat terang, lurus dari atas, dan memenuhi layar.
 
 ## Fitur keamanan
 

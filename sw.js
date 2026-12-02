@@ -33,6 +33,8 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // tidak pernah menyentuh situs lain
+  // Halaman lain di situs yang sama (mis. ulang-tahun/) bukan bagian aplikasi: jangan disentuh.
+  if (url.pathname.startsWith(new URL('./ulang-tahun/', self.registration.scope).pathname)) return;
 
   // Halaman: coba jaringan dulu (agar pembaruan cepat masuk), jatuh ke cache saat offline.
   if (req.mode === 'navigate') {
